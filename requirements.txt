@@ -1,0 +1,12 @@
+pandas>=2.2,<3
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+scikit-learn>=1.4,<2
+nltk>=3.8,<4
+vaderSentiment>=3.3,<4
+python-dotenv>=1.0,<2
+google-api-python-client>=2.100,<3
+google-auth-httplib2>=0.2,<1
+google-auth-oauthlib>=1.2,<2
+jupyter>=1.0,<2
+notebook>=7.0,<8

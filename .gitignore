@@ -1,0 +1,67 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# =========================
+# Virtual Environment
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# VS Code / IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs / Temporary Files
+# =========================
+*.log
+*.tmp
+*.temp
+*.bak
+
+# =========================
+# Local Downloaded Files
+# =========================
+downloaded_files/
+
+# =========================
+# Optional: Ignore Raw/Large Dataset
+# Uncomment if datasets should NOT be pushed to GitHub
+# =========================
+# dataset/data_youtube.csv
+
+# =========================
+# Secrets / API Keys
+# =========================
+*.key
+*.pem
+credentials.json
+client_secret*.json
